@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Trener Matematyki: Ułamki zwykłe (32 pytania) | Bartek Czyżyk</title>
+    <link rel="icon" type="image/png" href="../../favicon_bartek.png">
+    <link rel="stylesheet" href="../quiz_style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="quiz-header">
+            <a href="../../index.html" class="back-link">⬅ Wróć na stronę główną</a>
+            <h1>➗ Matematyka – Trener Przed Sprawdzianem</h1>
+            <p class="subtitle">Ułamki zwykłe: iloraz, porównywanie, dodawanie i odejmowanie • Klasa 5 (SP nr 2 w Jeleniej Górze)</p>
+        </header>
+
+        <section class="welcome-banner">
+            <img src="nauka_matematyka.jpg" alt="Bartek rozwiązuje zadania z ułamków" onerror="this.src='../bartek_brawo.jpg'">
+            <div class="welcome-content">
+                <h2 style="margin: 0 0 0.45rem 0; color: #56D364; font-size: 1.15rem;">👋 Hej! Tu Bartek — zapraszam Cię na mój trening z ułamków zwykłych!</h2>
+                <p style="margin: 0 0 0.55rem 0; color: #e6edf3; font-size: 0.94rem;">
+                    Przygotowałem 32 zadania dokładnie pod sprawdzian w klasie 5: ułamek jako iloraz, porównywanie ułamków oraz dodawanie i odejmowanie o takich samych i różnych mianownikach.
+                    Możesz trenować po jednym dziale (8 pytań) albo odpalić Wielki Test ze wszystkich 32 zadań!
+                </p>
+                <span style="font-size: 0.84rem; color: #58a6ff; font-weight: bold;">🎯 Wyzwanie: Uważaj na skracanie wyników i pożyczanie całości! Dasz radę zdobyć 100%?</span>
+            </div>
+        </section>
+
+        <nav class="module-bar" aria-label="Wybór działu z ułamków zwykłych">
+            <button class="mod-btn active" onclick="selectMathRange('all', this)">🏆 Wszystko (32 pytania)</button>
+            <button class="mod-btn" onclick="selectMathRange('part1', this)">1️⃣ Ułamek jako iloraz (1–8)</button>
+            <button class="mod-btn" onclick="selectMathRange('part2', this)">2️⃣ Porównywanie (9–16)</button>
+            <button class="mod-btn" onclick="selectMathRange('part3', this)">3️⃣ Te same mianowniki (17–24)</button>
+            <button class="mod-btn" onclick="selectMathRange('part4', this)">4️⃣ Różne mianowniki (25–32)</button>
+        </nav>
+
+        <main id="quiz-app">
+            <div id="quiz-box" class="card">
+                <div class="progress-bar">
+                    <span id="question-counter">Pytanie 1 / 32</span>
+                    <span id="score-counter">Wynik: 0 pkt</span>
+                </div>
+                <h2 id="question-text">Ładowanie zadań z matematyki...</h2>
+                <div id="answers-container" class="answers-grid"></div>
+                <div id="feedback-box" class="feedback hidden"></div>
+                <button id="next-btn" class="btn-primary hidden">Następne pytanie ➔</button>
+            </div>
+
+            <div id="result-box" class="card hidden">
+                <h2>🏆 Koniec treningu z ułamków zwykłych!</h2>
+                <p id="final-score-text"></p>
+                <div id="summary-details"></div>
+                <button id="restart-btn" class="btn-primary">🔄 Zagraj jeszcze raz</button>
+                <a href="../../index.html" class="btn-secondary">🏠 Powrót do Centrum Treningowego</a>
+            </div>
+        </main>
+    </div>
+
+    <script src="matematyka_pytania.js"></script>
+    <script>
+        const allMathQuestions = [...quizQuestions];
+
+        function selectMathRange(rangeKey, btnElement) {
+            document.querySelectorAll('.mod-btn').forEach(btn => btn.classList.remove('active'));
+            if (btnElement) btnElement.classList.add('active');
+
+            if (rangeKey === 'all') {
+                quizQuestions = [...allMathQuestions];
+            } else if (rangeKey === 'part1') {
+                quizQuestions = allMathQuestions.slice(0, 8);
+            } else if (rangeKey === 'part2') {
+                quizQuestions = allMathQuestions.slice(8, 16);
+            } else if (rangeKey === 'part3') {
+                quizQuestions = allMathQuestions.slice(16, 24);
+            } else if (rangeKey === 'part4') {
+                quizQuestions = allMathQuestions.slice(24, 32);
+            }
+
+            const restartBtn = document.getElementById('restart-btn');
+            if (restartBtn) restartBtn.click();
+        }
+    </script>
+    <script src="../quiz_silnik.js"></script>
+    <script src="../quiz_stopka.js"></script>
+</body>
+</html>
