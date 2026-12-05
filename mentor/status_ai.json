@@ -1,7 +1,7 @@
 {
-  "data": "17.11.2026",
-  "projekt": "Centrum Treningowe – Trener Biologii",
-  "pochwala": "Świetna robota, Bartek! Karta misji biologicznej z flexboxem i responsywnym zawijaniem (`flex-wrap: wrap`) prezentuje się mega profesjonalnie, a dodanie własnej grafiki z dopasowanym `alt` buduje świetny, autorski klimat. Doskonale dobrałeś paletę barw – szmaragdowy akcent idealnie pasuje do tematu biologii!",
-  "wskazowka": "Podobnie jak w module geografii, masz tutaj sporo stylów inline w atrybucie `style=\"...\"` – spróbuj przenieść reguły dla `.mission-card` do sekcji `<style>` w nagłówku, aby kod był jeszcze bardziej przejrzysty.",
-  "odznaka": "Architekt Misji Biologicznych 🔬"
+  "data": "05.12.2026",
+  "projekt": "Portfolio & Sukcesy Szachowe U-14",
+  "pochwala": "Ogromne gratulacje Bartek! Nowa sekcja z VI miejscem w Mikołajkowym Turnieju Szachowym (U-14) oraz plakat z Piernikowym Sweterkiem prezentują się świetnie. Użyłeś semantycznego znacznika `<figure>` i `<figcaption>` oraz responsywnego układu kart R&D!",
+  "wskazowka": "Zauważ, że na stronie pojawiło się teraz więcej stylów wpisanych bezpośrednio w atrybutach `style=\"...\"` – w wolnej chwili przenieś je do klas w pliku `style.css`, aby kod HTML był jeszcze czystszy!",
+  "odznaka": "Mistrz Szachownicy & Architekt HTML ♟️🚀"
 }
