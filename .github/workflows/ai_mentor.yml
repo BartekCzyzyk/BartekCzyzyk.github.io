@@ -7,6 +7,11 @@ on:
     paths-ignore:
       - 'mentor/**'
       - '.github/**'
+  workflow_dispatch:
+
+concurrency:
+  group: apex-ai-mentor-${{ github.ref }}
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -32,7 +37,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python3 - << 'EOF'
-          import os, json, urllib.request, urllib.error
+          import os, json, time, urllib.request, urllib.error
           from datetime import datetime
 
           api_key = os.environ.get("GEMINI_API_KEY")
@@ -74,36 +79,41 @@ jobs:
           }}"""
 
           host = "generativelanguage." + "googleapis.com"
-          url = f"https://{host}/v1beta/models/gemini-3.8-flash:generateContent?key={api_key}"
+          models = ["gemini-3.5-flash", "gemini-3.5-flash-lite"]
 
           payload = {
               "contents": [{"parts": [{"text": prompt}]}],
               "generationConfig": {
-                  "responseMimeType": "application/json",
-                  "thinkingConfig": {
-                      "thinkingBudget": 0
-                  }
+                  "responseMimeType": "application/json"
               }
           }
 
-          req = urllib.request.Request(
-              url,
-              data=json.dumps(payload).encode("utf-8"),
-              headers={"Content-Type": "application/json"}
-          )
+          ai_data = None
+          last_err = ""
+          for model in models:
+              url = f"https://{host}/v1beta/models/{model}:generateContent?key={api_key}"
+              for attempt in range(2):
+                  try:
+                      req = urllib.request.Request(
+                          url,
+                          data=json.dumps(payload).encode("utf-8"),
+                          headers={"Content-Type": "application/json"}
+                      )
+                      with urllib.request.urlopen(req, timeout=30) as resp:
+                          result = json.loads(resp.read().decode("utf-8"))
+                          raw_text = result["candidates"][0]["content"]["parts"][0]["text"]
+                          ai_data = json.loads(raw_text)
+                          print(f"Sukces na modelu {model}")
+                          break
+                  except Exception as e:
+                      last_err = f"{model} (próba {attempt+1}): {e}"
+                      print(last_err)
+                      time.sleep(3)
+              if ai_data:
+                  break
 
-          try:
-              with urllib.request.urlopen(req, timeout=30) as resp:
-                  result = json.loads(resp.read().decode("utf-8"))
-                  first_candidate = next(iter(result["candidates"]))
-                  first_part = next(iter(first_candidate["content"]["parts"]))
-                  raw_text = first_part["text"]
-                  ai_data = json.loads(raw_text)
-          except urllib.error.HTTPError as e:
-              print("Błąd HTTP z API Gemini:", e.code, e.read().decode("utf-8"))
-              exit(1)
-          except Exception as e:
-              print("Timeout lub błąd połączenia z API Gemini:", e)
+          if not ai_data:
+              print("Nie udało się uzyskać odpowiedzi z API Gemini:", last_err)
               exit(1)
 
           status_payload = {
@@ -135,5 +145,8 @@ jobs:
           git config user.name "APEX AI Mentor"
           git config user.email "mentor@akademia-apex.pl"
           git add mentor/status_ai.json mentor/mentor_log.json
-          git diff --staged --quiet || git commit -m "🤖 Aktualizacja statusu AI Mentora"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "🤖 Aktualizacja statusu AI Mentora"
+            git pull --rebase origin main
+            git push
+          fi
