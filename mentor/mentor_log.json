@@ -68,6 +68,12 @@
       "projekt": "Centrum Treningowe – Personalizacja Biblioteki APEX",
       "podsumowanie": "Aktualizacja docelowego adresu odnośnika w sekcji biblioteki na spersonalizowany profil gracza z parametrem query.",
       "wskazowka_do_weryfikacji": "W tym samym elemencie `<a>` masz jeszcze sporo dodanych stylów w atrybucie `style=\"...\"`. Przy najbliższej okazji przenieś je do pliku CSS pod osobną klasę, np. `.button-apex-library`, a HTML pozostanie wzorowo czysty."
+    },
+    {
+      "data": "2026-12-08",
+      "projekt": "Centrum Treningowe Quizów – Szlifowanie Treści UX",
+      "podsumowanie": "Poprawienie literówki w głównym nagłówku H1 sekcji Centrum Treningowego Quizów.",
+      "wskazowka_do_weryfikacji": "Spójrz linijkę wyżej na atrybut `alt` w znaczniku `<img>` – tam też schowała się jeszcze literówka („Bata w Centrum...\"). W wolnej chwili warto ją poprawić, żeby opis dla czytników był idealny."
     }
   ]
 }
