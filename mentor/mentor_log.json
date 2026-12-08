@@ -56,6 +56,12 @@
       "projekt": "Centrum Treningowe – Moduł Biologii Obrazkowej",
       "podsumowanie": "Wdrożenie nowej karty trenera biologii wizualnej o cudzożywności w menu głównym quizów wraz z uporządkowaniem struktury komentarzy HTML.",
       "wskazowka_do_weryfikacji": "Gdy będziesz dopracowywać podpięty plik `biologia/cudzozywnosc_obrazki.html`, pamiętaj o wydzieleniu tablicy z pytaniami do osobnego pliku JS, aby zachować świetną separację danych od logiki."
+    },
+    {
+      "data": "2026-12-08",
+      "projekt": "Centrum Treningowe – Publiczna Biblioteka APEX",
+      "podsumowanie": "Wdrożenie wyróżnionej sekcji z nawigacją do chmurowej biblioteki quizów oraz zaimplementowanie bezpiecznych odnośników zewnętrznych.",
+      "wskazowka_do_weryfikacji": "Masz tu jeszcze trochę stylów wpisanych bezpośrednio w atrybutach `style=\"...\"` wewnątrz HTML. Spróbuj przy najbliższej okazji przenieść te reguły do pliku CSS pod nową klasę, np. `.apex-banner`, żeby Twój kod HTML pozostał czyściutki i łatwy w edycji."
     }
   ]
 }

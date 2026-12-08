@@ -1,7 +1,7 @@
 {
   "data": "08.12.2026",
-  "projekt": "Centrum Treningowe – Moduł Biologii Obrazkowej",
-  "pochwala": "Siema Bartek! Świetna robota z rozbudową menu quizów – nowa karta o cudzożywności idealnie wpisuje się w spójny styl całej aplikacji. Bardzo doceniam, że przy okazji zadbałeś o detale i zaktualizowałeś numerację w komentarzach HTML, co świadczy o pełnym profesjonalizmie i dbaniu o porządek w kodzie!",
-  "wskazowka": "Gdy będziesz dopracowywać podpięty plik `biologia/cudzozywnosc_obrazki.html`, pamiętaj o wydzieleniu tablicy z pytaniami do osobnego pliku JS, aby zachować świetną separację danych od logiki.",
-  "odznaka": "Architekt Spójnego Kodowania 🌿"
+  "projekt": "Centrum Treningowe – Publiczna Biblioteka APEX",
+  "pochwala": "Świetna robota z nową sekcją baneru dla biblioteki quizów w chmurze, Bartek! Wygląda to bardzo profesjonalnie, a połączenie eleganckiego gradientu z nowoczesnymi kolorami robi świetne wrażenie. Bardzo doceniam też to, że pamiętałeś o atrybucie `rel=\"noopener\"` przy otwieraniu linku w nowej karcie – to dojrzała i bezpieczna praktyka programistyczna!",
+  "wskazowka": "Masz tu jeszcze trochę stylów wpisanych bezpośrednio w atrybutach `style=\"...\"` wewnątrz HTML. Spróbuj przy najbliższej okazji przenieść te reguły do pliku CSS pod nową klasę, np. `.apex-banner`, żeby Twój kod HTML pozostał czyściutki i łatwy w edycji.",
+  "odznaka": "Architekt Chmury APEX ⚡"
 }
