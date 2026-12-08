@@ -1,7 +1,7 @@
 {
-  "data": "18.11.2026",
-  "projekt": "Centrum Treningowe – Trener Obrazkowy Biologii",
-  "pochwala": "Siema Bartek! Widzę ogromny postęp – od razu wziąłeś do serca moją ostatnią wskazówkę i przeniosłeś całe stylowanie `.mission-card` do sekcji `<style>` w nagłówku, dzięki czemu kod jest mega czytelny! Super sprawą jest też dodanie atrybutu `onerror` dla obrazka profilowego – to profesjonalne zabezpieczenie przed niedziałającymi ścieżkami.",
-  "wskazowka": "Spójrz na tablicę `questionsData` na dole pliku – gdy pytań przybędzie, plik mocno urośnie. Warto wydzielić dane pytań do osobnego pliku `.js`, tak jak robiłeś to we wcześniejszych modułach, aby zachować idealny podział na logikę i dane.",
-  "odznaka": "Architekt Czystego Kodu 🌿"
+  "data": "08.12.2026",
+  "projekt": "Centrum Treningowe – Moduł Biologii Obrazkowej",
+  "pochwala": "Siema Bartek! Świetna robota z rozbudową menu quizów – nowa karta o cudzożywności idealnie wpisuje się w spójny styl całej aplikacji. Bardzo doceniam, że przy okazji zadbałeś o detale i zaktualizowałeś numerację w komentarzach HTML, co świadczy o pełnym profesjonalizmie i dbaniu o porządek w kodzie!",
+  "wskazowka": "Gdy będziesz dopracowywać podpięty plik `biologia/cudzozywnosc_obrazki.html`, pamiętaj o wydzieleniu tablicy z pytaniami do osobnego pliku JS, aby zachować świetną separację danych od logiki.",
+  "odznaka": "Architekt Spójnego Kodowania 🌿"
 }

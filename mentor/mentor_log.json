@@ -50,6 +50,12 @@
       "projekt": "Centrum Treningowe – Trener Obrazkowy Biologii",
       "podsumowanie": "Wdrożenie nowego interaktywnego trenera obrazkowego z biologii z ulepszoną strukturą CSS w sekcji head oraz zaimplementowanym mechanizmem awaryjnym dla grafik.",
       "wskazowka_do_weryfikacji": "Spójrz na tablicę `questionsData` na dole pliku – gdy pytań przybędzie, plik mocno urośnie. Warto wydzielić dane pytań do osobnego pliku `.js`, tak jak robiłeś to we wcześniejszych modułach, aby zachować idealny podział na logikę i dane."
+    },
+    {
+      "data": "2026-12-08",
+      "projekt": "Centrum Treningowe – Moduł Biologii Obrazkowej",
+      "podsumowanie": "Wdrożenie nowej karty trenera biologii wizualnej o cudzożywności w menu głównym quizów wraz z uporządkowaniem struktury komentarzy HTML.",
+      "wskazowka_do_weryfikacji": "Gdy będziesz dopracowywać podpięty plik `biologia/cudzozywnosc_obrazki.html`, pamiętaj o wydzieleniu tablicy z pytaniami do osobnego pliku JS, aby zachować świetną separację danych od logiki."
     }
   ]
 }
