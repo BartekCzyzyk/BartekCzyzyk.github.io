@@ -1,7 +1,7 @@
 {
   "data": "08.12.2026",
-  "projekt": "Centrum Treningowe – Publiczna Biblioteka APEX",
-  "pochwala": "Świetna robota z nową sekcją baneru dla biblioteki quizów w chmurze, Bartek! Wygląda to bardzo profesjonalnie, a połączenie eleganckiego gradientu z nowoczesnymi kolorami robi świetne wrażenie. Bardzo doceniam też to, że pamiętałeś o atrybucie `rel=\"noopener\"` przy otwieraniu linku w nowej karcie – to dojrzała i bezpieczna praktyka programistyczna!",
-  "wskazowka": "Masz tu jeszcze trochę stylów wpisanych bezpośrednio w atrybutach `style=\"...\"` wewnątrz HTML. Spróbuj przy najbliższej okazji przenieść te reguły do pliku CSS pod nową klasę, np. `.apex-banner`, żeby Twój kod HTML pozostał czyściutki i łatwy w edycji.",
-  "odznaka": "Architekt Chmury APEX ⚡"
+  "projekt": "Centrum Treningowe – Personalizacja Biblioteki APEX",
+  "pochwala": "Świetna robota, Bartek! Precyzyjnie podmieniłeś ogólny link na bezpośredni odnośnik do Twojego spersonalizowanego profilu z parametrem `nick=BartekC`. Dzięki temu każdy od razu trafi dokładnie do Twojej chmurowej kolekcji quizów!",
+  "wskazowka": "W tym samym elemencie `<a>` masz jeszcze sporo dodanych stylów w atrybucie `style=\"...\"`. Przy najbliższej okazji przenieś je do pliku CSS pod osobną klasę, np. `.button-apex-library`, a HTML pozostanie wzorowo czysty.",
+  "odznaka": "Architekt Linków i URL 🔗"
 }

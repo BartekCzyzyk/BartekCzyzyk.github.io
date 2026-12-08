@@ -62,6 +62,12 @@
       "projekt": "Centrum Treningowe – Publiczna Biblioteka APEX",
       "podsumowanie": "Wdrożenie wyróżnionej sekcji z nawigacją do chmurowej biblioteki quizów oraz zaimplementowanie bezpiecznych odnośników zewnętrznych.",
       "wskazowka_do_weryfikacji": "Masz tu jeszcze trochę stylów wpisanych bezpośrednio w atrybutach `style=\"...\"` wewnątrz HTML. Spróbuj przy najbliższej okazji przenieść te reguły do pliku CSS pod nową klasę, np. `.apex-banner`, żeby Twój kod HTML pozostał czyściutki i łatwy w edycji."
+    },
+    {
+      "data": "2026-12-08",
+      "projekt": "Centrum Treningowe – Personalizacja Biblioteki APEX",
+      "podsumowanie": "Aktualizacja docelowego adresu odnośnika w sekcji biblioteki na spersonalizowany profil gracza z parametrem query.",
+      "wskazowka_do_weryfikacji": "W tym samym elemencie `<a>` masz jeszcze sporo dodanych stylów w atrybucie `style=\"...\"`. Przy najbliższej okazji przenieś je do pliku CSS pod osobną klasę, np. `.button-apex-library`, a HTML pozostanie wzorowo czysty."
     }
   ]
 }
