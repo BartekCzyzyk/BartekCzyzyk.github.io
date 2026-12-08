@@ -1,7 +1,7 @@
 {
   "uczen": "Bartek Czyżyk",
   "poziom": "Junior Web & Scratch Architect (Klasa 5B)",
-  "ostatnia_aktualizacja": "2026-11-17",
+  "ostatnia_aktualizacja": "2026-12-08",
   "zdobyte_umiejetnosci": [
     "Podstawy HTML5 i semantyczna struktura strony",
     "Stylowanie CSS3 (Dark Mode, Flexbox, karty UI)",
@@ -44,6 +44,12 @@
       "projekt": "Centrum Treningowe – Trener Biologii",
       "podsumowanie": "Wdrożenie responsywnej karty misji biologicznej z własną grafiką oraz wprowadzeniem do quizu o budowie komórki.",
       "wskazowka_do_weryfikacji": "Podobnie jak w module geografii, masz tutaj sporo stylów inline w atrybucie `style=\"...\"` – spróbuj przenieść reguły dla `.mission-card` do sekcji `<style>` w nagłówku, aby kod był jeszcze bardziej przejrzysty."
+    },
+    {
+      "data": "2026-12-08",
+      "projekt": "Centrum Treningowe – Trener Obrazkowy Biologii",
+      "podsumowanie": "Wdrożenie nowego interaktywnego trenera obrazkowego z biologii z ulepszoną strukturą CSS w sekcji head oraz zaimplementowanym mechanizmem awaryjnym dla grafik.",
+      "wskazowka_do_weryfikacji": "Spójrz na tablicę `questionsData` na dole pliku – gdy pytań przybędzie, plik mocno urośnie. Warto wydzielić dane pytań do osobnego pliku `.js`, tak jak robiłeś to we wcześniejszych modułach, aby zachować idealny podział na logikę i dane."
     }
   ]
 }

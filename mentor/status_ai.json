@@ -1,7 +1,7 @@
 {
-  "data": "05.12.2026",
-  "projekt": "Portfolio & Sukcesy Szachowe U-14",
-  "pochwala": "Ogromne gratulacje Bartek! Nowa sekcja z VI miejscem w Mikołajkowym Turnieju Szachowym (U-14) oraz plakat z Piernikowym Sweterkiem prezentują się świetnie. Użyłeś semantycznego znacznika `<figure>` i `<figcaption>` oraz responsywnego układu kart R&D!",
-  "wskazowka": "Zauważ, że na stronie pojawiło się teraz więcej stylów wpisanych bezpośrednio w atrybutach `style=\"...\"` – w wolnej chwili przenieś je do klas w pliku `style.css`, aby kod HTML był jeszcze czystszy!",
-  "odznaka": "Mistrz Szachownicy & Architekt HTML ♟️🚀"
+  "data": "18.11.2026",
+  "projekt": "Centrum Treningowe – Trener Obrazkowy Biologii",
+  "pochwala": "Siema Bartek! Widzę ogromny postęp – od razu wziąłeś do serca moją ostatnią wskazówkę i przeniosłeś całe stylowanie `.mission-card` do sekcji `<style>` w nagłówku, dzięki czemu kod jest mega czytelny! Super sprawą jest też dodanie atrybutu `onerror` dla obrazka profilowego – to profesjonalne zabezpieczenie przed niedziałającymi ścieżkami.",
+  "wskazowka": "Spójrz na tablicę `questionsData` na dole pliku – gdy pytań przybędzie, plik mocno urośnie. Warto wydzielić dane pytań do osobnego pliku `.js`, tak jak robiłeś to we wcześniejszych modułach, aby zachować idealny podział na logikę i dane.",
+  "odznaka": "Architekt Czystego Kodu 🌿"
 }
