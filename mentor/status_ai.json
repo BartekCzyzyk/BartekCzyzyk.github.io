@@ -1,7 +1,7 @@
 {
   "data": "13.12.2026",
-  "projekt": "Centrum Treningowe – Naprawa Linków Zewnętrznych",
-  "pochwala": "Super czujność, Bartek! Dodanie protokołu `https://` do adresu portfolio Taty to strzał w dziesiątkę – bez tego przeglądarka traktowałaby link jako lokalny podfolder i wyrzucała błąd 404. Świetnie, że dbasz o to, by wszystkie odnośniki na stronie działały bez zarzutu!",
-  "wskazowka": "W tym samym znaczniku `<a>` masz jeszcze style wpisane bezpośrednio przez atrybut `style=\"...\"`. Przy najbliższej okazji przenieś je do pliku CSS pod klasę `.button-quiz`, a Twój HTML będzie wzorowo czysty.",
-  "odznaka": "Pogromca Złych Linków 🌐"
+  "projekt": "Centrum Treningowe – Precyzyjna Nawigacja Zewnętrzna",
+  "pochwala": "Kawał dobrej roboty z doprecyzowaniem linku do portfolio Taty! Jawne podanie ścieżki `/index.html` to świetna praktyka devowa – dzięki temu serwer i przeglądarka od razu wiedzą, który plik wywołać, bez straty czasu na domyślne przekierowania.",
+  "wskazowka": "W tym samym elemencie `<a>` masz jeszcze dopisane style w atrybucie `style=\"text-align: center; margin-top: auto;\"`. Przenieś je do klasy `.button-quiz` w arkuszu CSS, a Twój kod HTML będzie wyjątkowo czysty!",
+  "odznaka": "Mistrz Precyzyjnych Linków 🌐"
 }

@@ -80,6 +80,12 @@
       "projekt": "Centrum Treningowe – Naprawa Linków Zewnętrznych",
       "podsumowanie": "Naprawienie adresu URL w odnośniku do portfolio zewnętrznego poprzez dodanie protokołu HTTPS.",
       "wskazowka_do_weryfikacji": "W tym samym znaczniku `<a>` masz jeszcze style wpisane bezpośrednio przez atrybut `style=\"...\"`. Przy najbliższej okazji przenieś je do pliku CSS pod klasę `.button-quiz`, a Twój HTML będzie wzorowo czysty."
+    },
+    {
+      "data": "2026-12-13",
+      "projekt": "Centrum Treningowe – Precyzyjna Nawigacja Zewnętrzna",
+      "podsumowanie": "Doprecyzowanie pełnej ścieżki URL z plikiem index.html w odnośniku do portfolio zewnętrznego.",
+      "wskazowka_do_weryfikacji": "W tym samym elemencie `<a>` masz jeszcze dopisane style w atrybucie `style=\"text-align: center; margin-top: auto;\"`. Przenieś je do klasy `.button-quiz` w arkuszu CSS, a Twój kod HTML będzie wyjątkowo czysty!"
     }
   ]
 }
