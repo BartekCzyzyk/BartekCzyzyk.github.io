@@ -1,7 +1,7 @@
 {
   "uczen": "Bartek Czyżyk",
   "poziom": "Junior Web & Scratch Architect (Klasa 5B)",
-  "ostatnia_aktualizacja": "2026-12-08",
+  "ostatnia_aktualizacja": "2026-12-13",
   "zdobyte_umiejetnosci": [
     "Podstawy HTML5 i semantyczna struktura strony",
     "Stylowanie CSS3 (Dark Mode, Flexbox, karty UI)",
@@ -74,6 +74,12 @@
       "projekt": "Centrum Treningowe Quizów – Szlifowanie Treści UX",
       "podsumowanie": "Poprawienie literówki w głównym nagłówku H1 sekcji Centrum Treningowego Quizów.",
       "wskazowka_do_weryfikacji": "Spójrz linijkę wyżej na atrybut `alt` w znaczniku `<img>` – tam też schowała się jeszcze literówka („Bata w Centrum...\"). W wolnej chwili warto ją poprawić, żeby opis dla czytników był idealny."
+    },
+    {
+      "data": "2026-12-13",
+      "projekt": "Centrum Treningowe – Naprawa Linków Zewnętrznych",
+      "podsumowanie": "Naprawienie adresu URL w odnośniku do portfolio zewnętrznego poprzez dodanie protokołu HTTPS.",
+      "wskazowka_do_weryfikacji": "W tym samym znaczniku `<a>` masz jeszcze style wpisane bezpośrednio przez atrybut `style=\"...\"`. Przy najbliższej okazji przenieś je do pliku CSS pod klasę `.button-quiz`, a Twój HTML będzie wzorowo czysty."
     }
   ]
 }

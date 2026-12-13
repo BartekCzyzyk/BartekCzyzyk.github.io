@@ -1,7 +1,7 @@
 {
-  "data": "08.12.2026",
-  "projekt": "Centrum Treningowe Quizów – Szlifowanie Treści UX",
-  "pochwala": "Super, że wyłapałeś tę literówkę w nagłówku głównym! Dbanie o takie detale w treści strony to bardzo ważna część pracy każdego Web Developera – poprawny tytuł od razu wygląda profesjonalnie i buduje markę Twojego projektu. Świetny nawyk robienia szybkich, precyzyjnych commitów!",
-  "wskazowka": "Spójrz linijkę wyżej na atrybut `alt` w znaczniku `<img>` – tam też schowała się jeszcze literówka („Bata w Centrum...\"). W wolnej chwili warto ją poprawić, żeby opis dla czytników był idealny.",
-  "odznaka": "Mistrz Czujności i Detali 🔍"
+  "data": "13.12.2026",
+  "projekt": "Centrum Treningowe – Naprawa Linków Zewnętrznych",
+  "pochwala": "Super czujność, Bartek! Dodanie protokołu `https://` do adresu portfolio Taty to strzał w dziesiątkę – bez tego przeglądarka traktowałaby link jako lokalny podfolder i wyrzucała błąd 404. Świetnie, że dbasz o to, by wszystkie odnośniki na stronie działały bez zarzutu!",
+  "wskazowka": "W tym samym znaczniku `<a>` masz jeszcze style wpisane bezpośrednio przez atrybut `style=\"...\"`. Przy najbliższej okazji przenieś je do pliku CSS pod klasę `.button-quiz`, a Twój HTML będzie wzorowo czysty.",
+  "odznaka": "Pogromca Złych Linków 🌐"
 }
